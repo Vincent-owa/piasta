@@ -1,0 +1,1 @@
+var e=`/piasta/`.replace(/\/?$/,`/`),t=t=>e+t.replace(/^\//,``);function n(e,t){let n=Math.round(e);return t===`pl`?n.toLocaleString(`pl-PL`).replace(/ /g,` `)+`\xA0zł`:`PLN\xA0`+n.toLocaleString(`en-GB`)}export{n,t};
